@@ -1,0 +1,51 @@
+{
+  "name": "maplibre-gl-climbs",
+  "version": "1.0.0",
+  "description": "Finds the climbs in a GPX track, colours them by gradient on a MapLibre map and shows the profile of each one.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/maplibre-gl-climbs.d.ts",
+      "default": "./src/maplibre-gl-climbs.js"
+    },
+    "./style.css": "./src/maplibre-gl-climbs.css",
+    "./dist/*": "./dist/*"
+  },
+  "types": "./src/maplibre-gl-climbs.d.ts",
+  "files": [
+    "src",
+    "dist"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "keywords": [
+    "maplibre-gl",
+    "plugin",
+    "gpx",
+    "climb",
+    "elevation",
+    "gradient",
+    "cycling",
+    "hiking",
+    "openstreetmap"
+  ],
+  "author": "Biking Network (https://biking.network)",
+  "license": "MIT",
+  "homepage": "https://bikingnetwork.github.io/maplibre-gl-climbs/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bikingnetwork/maplibre-gl-climbs.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node build/build.js",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "peerDependencies": {
+    "maplibre-gl": "^5.0.0 || ^6.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
